@@ -57,3 +57,13 @@
     - Close-up front portrait on neutral mid-gray studio background, ruthless stone-cold killer stare, hardened jaw, narrowed unblinking eyes, zero empathy.
 16. **`EXP-03-04` — Hốt hoảng / cuống cuồng bỏ chạy** *(Beat 3, câu 20)*
     - Close-up front portrait on neutral mid-gray studio background, alarmed panicked expression, eyes wide glancing sideways, mouth open shouting urgently.
+
+---
+
+## Hàng 8 — Location Pack bổ trợ (5 góc máy cho `LOC-02` & `LOC-04`)
+
+17. **`LOC-02-STG` — Bãi đất + xe SUV đỗ sẵn** *(ref `LOC-02` + `PROP-01`)*: Góc thiết lập trung tâm cho 53 shot Beat 2–3, khóa vị trí xe SUV rêu trên bãi đất ven đường đua.
+18. **`LOC-02-REV` — Bãi đất (góc nhìn ngược 180°)** *(ref `LOC-02`)*: Hậu cảnh ngược chiều cho shot–reverse shot đối thoại Lisa–Gordon–Nam chính (ánh sáng đảo sang bên phải khung cho đúng vật lý).
+19. **`LOC-02-TOP` — Bãi đất + SUV (góc nhìn cao/top-down)** *(ref `LOC-02` + `PROP-01`)*: Góc nhìn từ trên xuống nóc xe SUV và mặt đất sát đường piste (cho cảnh bị bắn nằm đất & cảnh lên xe bỏ chạy).
+20. **`LOC-04-LOW` — Đồn cảnh sát bỏ hoang (góc thấp mặt sàn)** *(ref `LOC-04`)*: Góc thấp tầm nằm/ngồi dậy trên sàn bê tông nứt cho Beat 4–5 lúc nam chính tỉnh dậy thành zombie.
+21. **`LOC-04-UI` — Đồn cảnh sát bỏ hoang (nền tối sâu cho UI)** *(ref `LOC-04`)*: Góc hướng về mảng tường bê tông tối sâu để ghép lớp UI xanh neon `#00FF00` ở GĐ7 (không vẽ UI/chữ trực tiếp).
