@@ -1,0 +1,22 @@
+decision_id: dl-zombie-learning-img-seedream55
+project_id: zombie-learning
+kind: model_change
+decision: "Chốt cấu hình chuẩn sinh ảnh trên Dreamina Canvas cho toàn bộ các đợt
+  sinh ảnh (GĐ3a/GĐ3b và khung đầu): chọn model Seedream 5.5 (model ID:
+  seedream_5.5), tỷ lệ 9:16, độ phân giải 2K, số lượng 1 image/lượt, chế độ
+  Auto, và BẬT Unlimited (0/image — giá gốc 23/image, giảm 23/image). Không tắt
+  Unlimited để tiêu credit chạy nhanh trừ khi có DecisionLog mới."
+rejected_options:
+  - seedream-5-0-lite — bị loại vì kém hơn Seedream 5.5 và không dùng đúng lựa
+    chọn Unlimited 0/image đang có
+  - turn-off-unlimited-23-credit-per-image — bị loại vì tốn 23 credit/image
+    không cần thiết khi gói Unlimited miễn phí 0/image
+  - count-4-images-per-run — bị loại vì chỉ sinh 1 image/lượt để kiểm soát gọn
+    từng take
+model_snapshot_id: dreamina-seedream-5-5-unlimited
+expected_cost_usd: 0
+review_condition: Xem lại khi Dreamina kết thúc ưu đãi Unlimited 0/image cho
+  Seedream 5.5, hoặc khi Seedream 5.5 không đạt yêu cầu khóa mặt/màu ở GĐ3b cần
+  đổi model khác.
+decided_by: vai-local (owner, con người)
+ts: 2026-12-12T18:38:30+07:00

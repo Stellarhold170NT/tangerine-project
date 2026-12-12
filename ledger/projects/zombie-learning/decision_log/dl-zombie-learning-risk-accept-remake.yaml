@@ -1,0 +1,31 @@
+decision_id: dl-zombie-learning-risk-accept-remake
+project_id: zombie-learning
+kind: risk_accept
+decision: "Người sở hữu quyết định đổi mục tiêu project zombie-learning: làm lại
+  Y HẸT 9 tập 'Zombie Angel: Revenge of the Dead' (NetShort) — thoại nguyên bản
+  + nhịp nguyên bản, hình ảnh tự sinh 100% bằng AI — cho mục đích học cá nhân tư
+  nhân, KHÔNG thương mại hóa, KHÔNG phát hành. Người sở hữu hiểu và chấp nhận
+  rủi ro pháp lý: đây là tác phẩm phái sinh không có giấy phép (ToS NetShort:
+  chỉ cấp phép cá nhân phi thương mại §5.1, cấm phái sinh và công khai §11.2,
+  tải xuống không tạo quyền sở hữu §6.2 — bản kiểm tra 29/11/2026 trong
+  knowledge/feeds/netshort-zombie-angel-structure-analysis.md); rủi ro thuộc
+  hoàn toàn về người sở hữu. Ghi nhận rõ trong sổ cái: mục tiêu này KHÔNG được
+  pipeline tangerine phục vụ — khóa đầu vào nhánh B/C từ GĐ3 (Chương 9) vẫn hiệu
+  lực, Cổng 3 không thể ký LicenseRecord khi thiếu giấy phép, project do đó
+  không thể đi tới GĐ8/GĐ9 trong pipeline; bản ghi này chỉ phản ánh trung thực
+  quyết định và trạng thái của project, không hợp thức hóa nội dung nào."
+rejected_options:
+  - "Sửa tay bản ghi dl-zombie-learning-init hoặc trường rights_tier cho khớp
+    mục tiêu mới — bị từ chối: append-only, ghi giá trị A/B/C nào cũng sai sự
+    thật"
+  - Beat-for-beat viết lại lời thoại (hợp lệ Nhánh C) — bị chủ project từ chối
+  - "Chỉ luyện tập ngoài sổ cái không ghi gì — bị chủ project từ chối: muốn mục
+    tiêu hiện diện trung thực trong sổ"
+model_snapshot_id: no-model-selected-yet
+expected_cost_usd: 0
+review_condition: Xem lại ngay khi project chuẩn bị phát hành/công khai bất kỳ
+  bản nào — khi đó Cổng 3 + LicenseRecord là bắt buộc và chưa thể đáp ứng nếu
+  thiếu giấy phép từ chủ bản quyền; hoặc khi người sở hữu đổi lại mục tiêu sang
+  câu chuyện tự viết (Nhánh C).
+decided_by: vai-local (owner, con người)
+ts: 2026-12-12T17:46:48+07:00

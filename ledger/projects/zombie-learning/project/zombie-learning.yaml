@@ -1,0 +1,43 @@
+project_id: zombie-learning
+name: Zombie Thriller Học — tập thử 60–90s
+duration_range: 60-90s/ngày, 9:16 dọc 720x1280
+rights_tier: C
+owner: vai-local
+charter:
+  muc_dich: >
+    Dự án học cá nhân: luyện quy trình 9 giai đoạn sản xuất phim AI theo
+    tangerine-cut trên một tập zombie thriller viết mới hoàn toàn (phòng sạch,
+    Nhánh C). Không thương mại hóa, không phát hành.
+  nguon_hoc:
+    - "9 tập 'Zombie Angel: Revenge of the Dead' (NetShort) — Nhánh A: chỉ học
+      cấu trúc/nhịp/màu, KHÔNG dùng frame, thoại hay nội dung gốc vào sản phẩm.
+      Phân tích đo được:
+      knowledge/feeds/netshort-zombie-angel-structure-analysis.md"
+  ranh_gioi_phap_ly:
+    - Kịch bản viết mới hoàn toàn (clean-room, Chương 7)
+    - Ảnh mốc tự sinh từ prompt tự viết — cấm dùng frame NetShort làm reference
+    - Không phát hành công khai — lưu nội bộ; nếu phát hành sau này phải qua
+      Cổng 3 đầy đủ (LicenseRecord + nhãn AI)
+  cong_thuc_muc_tieu:
+    hook: 0-5s
+    cu_ngoat: ~60% thời lượng
+    cliffhanger: cắt trước khi câu hỏi được trả lời
+    nhip_cat: 1.9-2.8s/shot (mục tiêu dựng), sinh clip 4-6s rồi cắt
+    mat_do_thoai: 80-97%
+    mau_sac: tối (luma 57-80), nhạt màu (sat 0.21-0.33), da ấm nổi trên nền tối
+  ky_luat_take: tối đa 3 lần sinh/shot; trần 6 take; hero scene 3 vòng rồi đổi phương án
+  kho_media: .media-root/ — alias 'zombie-learning', media://zombie-learning/...
+  trần_ngân_sách_ghi_chú: >
+    Người dùng dùng Dreamina subscription unlimited — chi phí biên ~0. Trần $10
+    là mốc kỹ thuật để cost guard hoạt động (cổng cứng §6.3); thực tế dự kiến
+    không chạm. Nâng trần khi cần qua DecisionLog.
+budget:
+  total_usd: 10
+  subscription_alloc_usd: 0
+  per_phase:
+    gd3_anh_mo: 5
+    gd6_shot: 5
+current_phase: 1
+checkpoints: []
+media_aliases:
+  - zombie-learning

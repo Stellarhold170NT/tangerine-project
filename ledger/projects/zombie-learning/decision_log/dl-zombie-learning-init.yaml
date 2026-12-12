@@ -1,0 +1,25 @@
+decision_id: dl-zombie-learning-init
+project_id: zombie-learning
+kind: budget_raise
+decision: "Quyết định khởi tạo project zombie-learning (người sở hữu: vai-local;
+  wutang điều phối). Dự án học cá nhân: zombie thriller, tập 60-90s dọc 9:16;
+  rights_tier C (phòng sạch, kịch bản tự viết; nguồn học chỉ là 9 tập NetShort
+  'Zombie Angel' ở Nhánh A — chỉ học cấu trúc/nhịp/màu, không dùng frame, thoại
+  hay nội dung gốc); không phát hành, lưu nội bộ — nếu phát hành sau này phải
+  qua Cổng 3 đầy đủ. Trần ngân sách tổng $10 USD mang tính kỹ thuật: người dùng
+  dùng Dreamina subscription unlimited nên chi phí biên ~0, dự kiến không chạm
+  trần; trần tồn tại để cổng cost guard (design.md §6.3) hoạt động; nâng trần
+  sau này qua DecisionLog mới. Chưa chọn model nào (quyết định pre-GĐ3, chưa
+  sinh media)."
+rejected_options:
+  - "khong-dat-tran — bị loại vì vi phạm cổng cứng tc-start: 'Không tạo project
+    khi thiếu trần ngân sách'"
+  - tran-20-usd — bị loại vì cao hơn mức cần thiết cho mốc kỹ thuật
+  - tran-0-usd — bị loại vì sẽ chặn GĐ3 vô ích
+model_snapshot_id: no-model-selected-yet
+expected_cost_usd: 0
+review_condition: Xem lại khi tangerine cost guard trả deny (vượt trần $10) hoặc
+  khi chi phí biên thực tế khác 0 (hết subscription unlimited) — khi đó ký
+  DecisionLog nâng trần mới trước khi tiếp tục GĐ3/GĐ5/GĐ6/GĐ7
+decided_by: vai-local (owner, con người)
+ts: 2026-12-12T17:35:58+07:00

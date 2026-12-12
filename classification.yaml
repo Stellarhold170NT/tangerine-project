@@ -1,0 +1,5 @@
+# classification.yaml — denylist cục bộ (gitignore, không commit)
+client_patterns:
+  - "<ten-don-vi-khach-1>"
+client_domains:
+  - "<mien-khach.vn>"

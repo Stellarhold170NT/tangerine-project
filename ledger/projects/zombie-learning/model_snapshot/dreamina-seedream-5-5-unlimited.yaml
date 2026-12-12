@@ -1,0 +1,26 @@
+snapshot_id: dreamina-seedream-5-5-unlimited
+model: seedream_5.5
+model_version: "5.5"
+provider: dreamina
+tier: unlimited
+price:
+  value: 0
+  unit: usd_per_image
+normalized_usd: 0
+normalized_unit: usd_per_image
+pricing_rules:
+  - mode: t2i/i2i (Auto, Unlimited)
+    resolution: 2K
+    billing_basis: per_image
+    unit_currency: credit
+    credits_per_unit: 0
+    aspect_ratio: 9:16
+    max_batch_count: 1
+captured_on: 2026-12-12
+source_url: https://dreamina.capcut.com/ai-tool/ai-canvas/bd40f03e-74af-4b35-865a-66013aae2cb2
+excerpt: Seedream 5.5 | 9:16 | 2K | 1 image | Auto | Unlimited (Turn off to use
+  credits for faster generation) | Current price 0/image. Original price
+  23/image. Discount 23/image. Unlimited.
+source_path: catalog/snapshots/dreamina-seedream-5-5-unlimited.yaml
+manual_price: true
+verified_by: vai-local
