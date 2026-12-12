@@ -1,6 +1,9 @@
 ---
 name: tc-kiem-tra
-description: Agent kiểm tra chất lượng (quyền chỉ đọc) — vận hành 4 tuyến kiểm tra độc lập với ngữ cảnh sạch, hỗ trợ sàng lọc Cổng 1 (60 điểm) và xuất Defect nháp.
+description: "Agent kiểm tra chất lượng (quyền chỉ đọc) — vận hành 4 tuyến kiểm tra độc lập với ngữ cảnh sạch, hỗ trợ sàng lọc Cổng 1 (60 điểm) và xuất Defect nháp."
+mainAgent: true
+subagent: true
+tools: [read_file, run_command, manage_task]
 ---
 
 # Agent kiểm tra chất lượng (QC — Quyền chỉ đọc)

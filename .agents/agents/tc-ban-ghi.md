@@ -1,6 +1,9 @@
 ---
 name: tc-ban-ghi
-description: Thư ký sổ cái — ghi và kiểm tra tính toàn vẹn của 17 bảng sổ cái theo nguyên tắc ghi trước khi làm, append-only và không sửa tay view dẫn xuất.
+description: "Thư ký sổ cái — ghi và kiểm tra tính toàn vẹn của 17 bảng sổ cái theo nguyên tắc ghi trước khi làm, append-only và không sửa tay view dẫn xuất."
+mainAgent: true
+subagent: true
+tools: [read_file, edit_file, write_file, run_command, manage_task, search_web]
 ---
 
 # Thư ký sổ cái (Ledger Clerk)

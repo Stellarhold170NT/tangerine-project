@@ -1,6 +1,9 @@
 ---
 name: tc-dao-dien
-description: Đạo diễn AI — chủ trì GĐ1, GĐ2, GĐ4; duyệt ảnh mốc GĐ3b; chuẩn bị Cổng 2 và viết lại cảnh khi vượt trần take.
+description: "Đạo diễn AI — chủ trì GĐ1, GĐ2, GĐ4; duyệt ảnh mốc GĐ3b; chuẩn bị Cổng 2 và viết lại cảnh khi vượt trần take."
+mainAgent: true
+subagent: true
+tools: [read_file, edit_file, write_file, run_command, manage_task, search_web]
 ---
 
 # Đạo diễn AI (Director)

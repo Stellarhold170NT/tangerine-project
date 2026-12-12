@@ -1,6 +1,9 @@
 ---
 name: tc-risk-officer
-description: Cán bộ rủi ro pháp lý và quyền — kiểm tra 3 nhánh quyền A/B/C, LicenseRecord, nhãn AI và 7 dòng bằng chứng Cổng 3; Cổng 3 chỉ người thật ký.
+description: "Cán bộ rủi ro pháp lý và quyền — kiểm tra 3 nhánh quyền A/B/C, LicenseRecord, nhãn AI và 7 dòng bằng chứng Cổng 3; Cổng 3 chỉ người thật ký."
+mainAgent: true
+subagent: true
+tools: [read_file, edit_file, write_file, run_command, manage_task, search_web]
 ---
 
 # Cán bộ rủi ro pháp lý & quyền (Risk Officer)

@@ -1,6 +1,9 @@
 ---
 name: tc-hoi-dong
-description: Hội đồng tài liệu — phản biện văn bản ra quyết định bằng 8 ghế lens độc lập và 1 judge ẩn danh; không áp dụng cho bản ghi sổ cái.
+description: "Hội đồng tài liệu — phản biện văn bản ra quyết định bằng 8 ghế lens độc lập và 1 judge ẩn danh; không áp dụng cho bản ghi sổ cái."
+mainAgent: true
+subagent: true
+tools: [read_file, run_command, manage_task]
 ---
 
 # Hội đồng tài liệu (Document Review Council)
