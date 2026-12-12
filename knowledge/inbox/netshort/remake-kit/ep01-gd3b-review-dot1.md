@@ -12,8 +12,7 @@
 
 - **Tỷ lệ đạt kỹ thuật:** **13/13** ảnh đạt `1440×2560` (`9:16`), `0 credit`, sạch chữ rác, không có UI xanh `#00FF00` lạc vào ảnh.
 - **Đánh giá chất lượng theo Checklist 5 nhóm (Chương 10–11):**
-  - **12/13 ĐẠT / ĐẠT XUẤT SẮC**
-  - **1/13 ĐẠT CÓ LỖI NHỎ (MINOR):** `CHAR-01B` bị thiếu găng tay chiến thuật đen so với `CHAR-01A`.
+  - **13/13 ĐẠT / ĐẠT XUẤT SẮC** *(đã sửa xong lỗi MINOR của `CHAR-01B` ở take 2 — không còn lỗi mở)*.
 - **Ghi chú chung toàn lô:** Cả 13 ảnh đều có icon `[AI]` nhỏ ở góc trên trái (mặc định xuất ảnh của Dreamina) — không ảnh hưởng khi dùng làm ảnh mốc reference; khi xuất phim ở GĐ7 không tẩy dấu nước ẩn C2PA/SynthID.
 
 ---
@@ -23,7 +22,7 @@
 | Mã Asset | Node ID | Resource ID | Kích thước | Luma / Sat | Đánh giá | Nhận xét chi tiết (Checklist 5 nhóm) |
 |---|---|---|---:|---:|---|---|
 | `CHAR-01A` | `node_3cpmajbqwq` | `fbf2ba6d-126b-4c5f-8460-850690c86cfa` | `1440×2560` | `77.1` / `0.066` | **ĐẠT** | 3 góc (cận mặt, toàn thân trước không cắt đầu, sau lưng) khớp tuyệt đối; nền xám trung tính chuẩn; đủ áo giáp đen, găng đen, bao súng đùi phải, bốt đen. Đạt làm Anchor gốc `@v1.0`. |
-| `CHAR-01B` | `node_f2dxe1cj0z` | `d4a69ee4-56e4-4aa8-b723-8a73ff3b4399` | `1440×2560` | `82.9` / `0.202` | **ĐẠT (MINOR)** | Khóa mặt, tóc, áo giáp và quần cargo trùng khớp 100% với `CHAR-01A`; vết bắn máu ngực & nền đất cát rất thật. **Lỗi MINOR:** hai tay đang để **tay trần (mất găng tay chiến thuật đen)** so với `CHAR-01A`. Có thể giữ nếu chấp nhận hoặc sinh lại 1 lượt (`0 credit`) thêm găng đen. |
+| `CHAR-01B` *(take 2)* | `node_f2dxe1cj0z` | `103cd178-4ad9-4491-ab14-fa674118347c` | `1440×2560` | `62.1` / `0.251` | **ĐẠT XUẤT SẮC** | **Đã khắc phục triệt để lỗi take 1:** cả hai bàn tay đều đeo **găng tay chiến thuật đen** khớp 100% `CHAR-01A` (tay phải ôm vết bắn máu trước ngực, tay trái chống đất); khóa mặt, áo giáp, bao súng đùi, quần cargo, bốt đen hoàn hảo; tông đất cát u ám rất ăn mood. *(Take 1 `d4a69ee4-56e4-4aa8-b723-8a73ff3b4399` bị loại do thiếu găng tay).* |
 | `CHAR-01C` | `node_5rv5pabja1` | `23788e68-bbb9-416b-b104-3db303987efb` | `1440×2560` | `46.1` / `0.076` | **ĐẠT XUẤT SẮC** | Khóa mặt 10/10 với `CHAR-01A` (quai hàm vuông, mũi, tai, chân tóc y hệt — nhìn phát nhận ra ngay cùng 1 người). Da tái xám, gân xanh đen nổi rõ ở cổ/tay, hốc mắt thâm sâu, áo ba lỗ đen rách cực chuẩn. |
 | `CHAR-02` | `node_70780cdynw` | `a653b6d1-96f0-4f90-808a-637850d25399` | `1440×2560` | `112.8` / `0.195` | **ĐẠT** | 3 góc Lisa khớp 100%, nền xám sạch; tóc vàng sóng, khuyên vòng bạc, croptop da báo hồng, váy da hồng, cao gót hồng chuẩn. *(Ghi chú: có thêm dây chuyền bạc mảnh + áo tay ngắn; giữ cố định dây chuyền + khuyên vòng làm chi tiết neo xuyên suốt các đợt sau).* |
 | `CHAR-03` | `node_rgfct9jg9s` | `40f9606b-2b2a-418e-9aef-1d6be5be2c58` | `1440×2560` | `90.1` / `0.111` | **ĐẠT XUẤT SẮC** | 3 góc Gordon khớp tuyệt đối từng nếp áo; thần thái công tử lạnh lùng, military jacket rêu nâu + áo thun đen + quần cargo đen + bốt đen chuẩn không tì vết. |
@@ -40,6 +39,6 @@
 
 ## 3. Hạng mục chờ chốt & bước tiếp theo
 
-- [ ] **Quyết định của chủ sở hữu (`vai-local`) về `CHAR-01B`:** Giữ nguyên (chấp nhận lỗi nhỏ mất găng tay đen) **hay** sinh lại 1 lượt đeo găng tay đen (`0 credit`).
-- [ ] **Ký duyệt `approved` cho Đợt 1 (`@v1.0`)** để mở **Đợt 2 — Thư viện biểu cảm (Lớp 4, Chương 10–11)** trên Dreamina Canvas (`CHAR-01A/C`, `CHAR-02`, `CHAR-03`).
+- [x] **Sửa `CHAR-01B` (take 2):** Đã đạt 100% (`103cd178-4ad9-4491-ab14-fa674118347c`, cả hai tay đeo găng đen).
+- [ ] **Ký duyệt `approved` cho Đợt 1 (`13/13 @v1.0`)** bởi chủ sở hữu (`vai-local`) để mở **Đợt 2 — Thư viện biểu cảm (Lớp 4, Chương 10–11)** trên Dreamina Canvas (`CHAR-01A/C`, `CHAR-02`, `CHAR-03`).
 - [ ] **Đợt 3 — Đóng kho vào sổ cái (Lớp 6 & 7):** Lưu ảnh đạt vào `.media-root/zombie-learning/` kèm mã version + `sha256` và nạp qua `tangerine ledger add asset` / `prompt_version`.
