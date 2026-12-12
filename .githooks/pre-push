@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# pre-push — kế thừa design §12: không đẩy khi có lỗi
+# Adapt cho tangerine-project: CLI `tangerine` thay cho node bin/tangerine.js
+set -uo pipefail
+command -v vanguard >/dev/null 2>&1 && vanguard check --run-bindings || echo "(vanguard chưa cài — bỏ qua, CI vẫn chạy)"
+if command -v tangerine >/dev/null 2>&1; then
+  tangerine ledger validate --full || { echo "✗ pre-push: tangerine ledger validate lỗi — sửa trước khi đẩy" >&2; exit 1; }
+else
+  echo "✗ pre-push: thiếu CLI tangerine — cài từ repo gốc: cd tangerine-cut && npm install -g ." >&2
+  exit 1
+fi
+exit 0

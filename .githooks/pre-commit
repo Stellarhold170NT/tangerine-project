@@ -1,0 +1,59 @@
+#!/usr/bin/env bash
+# pre-commit fail-closed — kế thừa design §12 của tangerine-cut
+# Adapt cho tangerine-project: validate sổ cái qua CLI `tangerine` (không có bin/ cục bộ)
+set -uo pipefail
+fail() { echo "✗ pre-commit: $1" >&2; exit 1; }
+
+# 1) gitleaks — thiếu gitleaks thì CHẶN (fail closed)
+if ! command -v gitleaks >/dev/null 2>&1; then
+  fail "thiếu gitleaks. Cài: brew install gitleaks | curl -sSfL https://raw.githubusercontent.com/gitleaks/gitleaks/master/install.sh | bash -s -- --binary-dir /usr/local/bin"
+fi
+gitleaks protect --staged -c .gitleaks.toml --redact || fail "phát hiện secret/IP trong staged — xem gitleaks-report"
+
+# 2) denylist khách cục bộ — THIẾU DENYLIST thì CHẶN + in file mẫu (không skip)
+if [ ! -f classification.yaml ]; then
+  cat >&2 <<'EOF'
+✗ pre-commit: thiếu classification.yaml (denylist cục bộ — gitignore, không commit).
+  Tạo file mẫu và điền từ khoá khách thực tế:
+
+      # classification.yaml — DENYLIST CỤC BỘ (không commit)
+      client_patterns:
+        - "<tên-đơn-vị-1>"
+        - "<tên-dự-án-khách>"
+
+EOF
+  exit 1
+fi
+
+# 3) validate sổ cái — fail closed: có file ledger staged thì CHỈ validate staged,
+#    KHÔNG fallback sang fixtures. Workspace này không có bin/ cục bộ → dùng CLI
+#    `tangerine` toàn cục (cài từ repo gốc: npm install -g E:\nt170\VSKILL\vAiPlatform\tangerine-cut)
+if command -v tangerine >/dev/null 2>&1; then
+  if git diff --cached --name-only | grep -qE '^ledger/.*\.(ya?ml|jsonl)$'; then
+    tangerine ledger validate --staged || fail "tangerine ledger validate --staged lỗi (fail closed)"
+  else
+    tangerine ledger validate --fixtures || fail "tangerine ledger validate --fixtures lỗi"
+  fi
+else
+  fail "thiếu CLI tangerine — cài từ repo gốc: cd tangerine-cut && npm install -g . (fail closed)"
+fi
+
+# 4) chặn file nặng / media / env / pem
+while IFS= read -r f; do
+  [ -z "$f" ] && continue
+  case "$f" in
+    *.mp4|*.mov|*.png|*.jpg|*.jpeg|*.wav|*.mp3|*.pdf|.env*|*.pem)
+      fail "file cấm vào git: $f (media + env theo D2/§12)";;
+  esac
+  if [ -f "$f" ] && [ "$(wc -c <"$f")" -ge 2097152 ]; then
+    fail "file ≥2MB: $f — để kho ngoài + media://alias"
+  fi
+done < <(git diff --cached --name-only)
+
+# 5) commit chạm vanguard.lock phải chạy lại vanguard check (bằng chứng khớp)
+if git diff --cached --name-only | grep -q "vanguard.lock"; then
+  command -v vanguard >/dev/null 2>&1 || fail "sửa vanguard.lock nhưng thiếu vanguard CLI"
+  vanguard check --run-bindings || fail "vanguard check không khớp bằng chứng trong lock"
+fi
+
+echo "✓ pre-commit OK (gitleaks + denylist + validate + size)"

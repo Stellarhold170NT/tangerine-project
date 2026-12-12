@@ -1,0 +1,44 @@
+# --- secrets / env (đặt tại, không bao giờ commit) ---
+.env
+.env.*
+*.pem
+*.key
+*token*
+*credential*
+# denylist khách cục bộ — gitignore theo thiết kế
+classification.yaml
+gitleaks-baseline.json
+
+# --- dữ liệu dự án thật & file phát sinh khi sử dụng (chỉ giữ view hiện tại + luật) ---
+ledger/projects/
+knowledge/inbox/
+archive/
+index.db
+db.sqlite
+db.sqlite-wal
+db.sqlite-shm
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+tmp/
+*.log
+catalog/snapshots/
+catalog/views/*
+!catalog/views/prices.md
+
+# --- media không vào git (D2) ---
+.media-root/
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.wav
+*.mp3
+*.pdf
+
+# --- node ---
+node_modules/
+dist/
+npm-*.tgz
+.vanguard/lock.tmp
