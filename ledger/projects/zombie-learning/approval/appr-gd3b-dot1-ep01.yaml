@@ -1,0 +1,9 @@
+approval_id: appr-gd3b-dot1-ep01
+approver_role: owner (vai-local)
+approver_kind: human
+target:
+  table: episode
+  id: ep-zombie-learning-01
+ts: 2026-12-12T22:26:00+07:00
+result: approved
+evidence_ref: knowledge/inbox/netshort/remake-kit/ep01-gd3b-review-dot1.md

@@ -1,0 +1,10 @@
+character_id: char-01-main
+project_id: zombie-learning
+description: A muscular Western man in his early 30s, former special forces
+  build, rugged square jawline, short slightly tousled black hair, light
+  stubble, intense dark eyes, wearing a fitted black t-shirt under a matte black
+  tactical vest, black tactical gloves, dark charcoal cargo pants with a black
+  thigh holster, and heavy black combat boots.
+voice_ref: media://zombie-learning/voices/char-01-main-tbd.wav
+canonical_sheet_ref: art-ep01-char-01a-v1-0
+continuity_health: ok

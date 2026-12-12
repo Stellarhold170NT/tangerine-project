@@ -1,0 +1,10 @@
+character_id: char-03-gordon
+project_id: zombie-learning
+description: A young Western man in his late 20s with a lean aristocratic build,
+  cold aloof expression, neatly styled short brown hair, clean-shaven sharp
+  face, wearing an open weathered olive-brown military field jacket layered over
+  a plain black t-shirt, black tactical cargo pants, a black leather belt with
+  metal buckle, and black tactical lace-up boots.
+voice_ref: media://zombie-learning/voices/char-03-gordon-tbd.wav
+canonical_sheet_ref: art-ep01-char-03-v1-0
+continuity_health: ok

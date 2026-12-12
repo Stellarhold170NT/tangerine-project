@@ -1,0 +1,9 @@
+character_id: char-04-zombies
+project_id: zombie-learning
+description: Crowd of Western background zombies of mixed ages and builds with
+  pale ashen-gray necrotic skin, dark blue-black veins, hollowed dark eyes,
+  dressed in tattered mud-stained everyday clothes in muted charcoal, dried
+  earth brown, weathered taupe, and soot black.
+voice_ref: media://zombie-learning/voices/char-04-zombies-tbd.wav
+canonical_sheet_ref: art-ep01-char-04-v1-0
+continuity_health: ok

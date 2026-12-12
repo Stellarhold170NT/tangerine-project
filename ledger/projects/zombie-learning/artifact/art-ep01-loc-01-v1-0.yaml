@@ -1,0 +1,7 @@
+artifact_id: art-ep01-loc-01-v1-0
+kind: location_plate
+episode_id: ep-zombie-learning-01
+phase: 3
+path: zombie-learning/assets/gd3a/loc-01-v1.0.png
+sha256: 57f10437def31c1d4321d871a7482859d7cc37b0a89846dbb0b4db3f7f5f86cf
+status: approved
