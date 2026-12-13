@@ -1,0 +1,25 @@
+snapshot_id: dreamina-seedance-2-0-fast-720p
+model: seedance_2.0_fast
+model_version: 2.0 Fast
+provider: dreamina
+tier: credits
+price:
+  value: 18
+  unit: credits_per_sec
+pricing_rules:
+  - mode: m2v/first_last_frame
+    resolution: 720p
+    billing_basis: per_second
+    unit_currency: credit
+    credits_per_unit: 18
+    aspect_ratio: 9:16
+    duration_range_sec: 4-15
+    sample_total_cost: 72
+    max_batch_count: 1
+captured_on: 2026-12-13
+source_url: https://dreamina.capcut.com/ai-tool/ai-canvas/bd40f03e-74af-4b35-865a-66013aae2cb2
+excerpt: "dreamina-canvas node quote (2026-12-13): seedance_2.0_fast | 720p | 4s
+  | 9:16 | m2v => maxCredits: 72 (18 credits/sec)."
+source_path: ledger/projects/zombie-learning/model_snapshot/dreamina-seedance-2-0-fast-720p.yaml
+manual_price: true
+verified_by: vai-local

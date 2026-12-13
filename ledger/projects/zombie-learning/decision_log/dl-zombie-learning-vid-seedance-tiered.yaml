@@ -1,0 +1,27 @@
+decision_id: dl-zombie-learning-vid-seedance-tiered
+project_id: zombie-learning
+kind: model_change
+decision: "Chốt cấu hình sinh video GĐ6 cho 2 tập (Ep01 + Ep02) trong ngân sách
+  hiện có 15.437 credits trên Dreamina Canvas: bỏ qua 480p cho bản chính thức,
+  khóa cứng độ phân giải 720p (9:16, 4s cơ sở, gộp 2 shot ngắn vào 1 clip khi
+  phù hợp). Chiến lược 2 tầng linh hoạt: (1) Cảnh dễ (~75-80%: đối thoại
+  cận/trung cảnh 1 người, reaction, góc tĩnh) dùng Seedance 2.0 Fast 720p
+  (seedance_2.0_fast, 72 credits/4s); (2) Cảnh khó (~20-25%: Hook 0-5s, hành
+  động bắn súng/bầy zombie, cận mặt biến đổi/Cliffhanger) nâng lên Seedance 2.5
+  Flash 720p (seedance_2.5_flash, 176 credits/4s, snapshot
+  dreamina-seedance-2-5-flash-720p). Dự kiến tổng 2 tập ~12.000-13.000 credits
+  (dư ~2.400-3.400 credits dự phòng retake)."
+rejected_options:
+  - 480p-final — bị loại vì dưới chuẩn 720x1280 của dự án, dễ nhòe môi/mắt khi
+    lip-sync và seedance_2.5_flash 480p (84 cr) còn đắt hơn seedance_2.0_fast
+    720p (72 cr)
+  - all-seedance-2-5-flash-720p — bị loại vì 176 cr/clip sẽ tiêu hết 15.437
+    credits ngay trong tập 1
+  - wan-3-0-prime-720p — bị loại vì 360 cr/clip quá đắt so với ngân sách
+model_snapshot_id: dreamina-seedance-2-0-fast-720p
+expected_cost_usd: 0
+review_condition: Xem lại sau khi hoàn tất 10 clip đầu của Ep01 nếu tỷ lệ retake
+  vượt 2.0x hoặc nếu chất lượng lip-sync của seedance_2.0_fast 720p không đạt
+  18/25 theo rubric Chương 12.
+decided_by: vai-local (owner, con người)
+ts: 2026-12-13T16:40:30+07:00

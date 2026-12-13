@@ -1,0 +1,15 @@
+snapshot_id: dreamina-elevenlabs-v4
+model: elevenlabs_v4
+model_version: v4
+provider: dreamina
+tier: credits
+price:
+  value: 5
+  unit: tokens_per_generation
+captured_on: 2026-12-13
+source_url: https://dreamina.capcut.com/ai-tool/ai-canvas/bd40f03e-74af-4b35-865a-66013aae2cb2
+excerpt: "dreamina-canvas node quote (2026-12-13): elevenlabs_v4 TTS => 5 cr
+  floor/node (~15 cr per 266 chars); 7 blocks (43 lines) = 125 cr total."
+source_path: ledger/projects/zombie-learning/model_snapshot/dreamina-elevenlabs-v4.yaml
+manual_price: true
+verified_by: vai-local

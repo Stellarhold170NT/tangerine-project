@@ -1,0 +1,49 @@
+captured: "20261213"
+provider: dreamina
+source_url: "https://dreamina.capcut.com/ai-tool/ai-canvas/bd40f03e-74af-4b35-865a-66013aae2cb2"
+models:
+  - model: seedance_2.0_fast
+    tier: m2v_720p_9x16
+    price: 18
+    unit: credits_per_sec
+    excerpt: "dreamina-canvas node quote (2026-12-13): seedance_2.0_fast | 720p | 4s | 9:16 | m2v => maxCredits: 72 (18 credits/sec)."
+    verified_by: human
+    output_rights: commercial
+    pricing_rules:
+      - mode: m2v
+        resolution: 720p
+        aspect_ratio: "9:16"
+        quality: fast
+        with_audio: true
+        billing_basis: per_second
+        unit_currency: credit
+        credits_per_unit: 18
+        sample_total_cost: 72
+        duration_range_sec: "4-15"
+        max_batch_count: 1
+  - model: seedance_2.5_flash
+    tier: m2v_720p_9x16
+    price: 44
+    unit: credits_per_sec
+    excerpt: "dreamina-canvas node quote (2026-12-13): seedance_2.5_flash | 720p | 4s | 9:16 | m2v => maxCredits: 176 (44 credits/sec)."
+    verified_by: human
+    output_rights: commercial
+    pricing_rules:
+      - mode: m2v
+        resolution: 720p
+        aspect_ratio: "9:16"
+        quality: flash
+        with_audio: true
+        billing_basis: per_second
+        unit_currency: credit
+        credits_per_unit: 44
+        sample_total_cost: 176
+        duration_range_sec: "4-15"
+        max_batch_count: 1
+  - model: seedream_5.5
+    tier: i2i_2k_9x16
+    price: 23
+    unit: tokens_per_image
+    excerpt: "Dreamina Web UI (2026-12-13): Seedream 5.5 | 9:16 | 2K | 1 image | Unlimited 0/image (Standard 23/image)."
+    verified_by: human
+    output_rights: commercial

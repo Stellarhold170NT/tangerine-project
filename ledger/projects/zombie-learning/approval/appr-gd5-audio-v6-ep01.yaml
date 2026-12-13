@@ -1,0 +1,9 @@
+approval_id: appr-gd5-audio-v6-ep01
+approver_role: owner (vai-local)
+approver_kind: human
+target:
+  table: episode
+  id: ep-zombie-learning-01
+ts: 2026-12-13T17:45:00+07:00
+result: approved
+evidence_ref: knowledge/inbox/netshort/remake-kit/ep01-gd5-voice-casting.md

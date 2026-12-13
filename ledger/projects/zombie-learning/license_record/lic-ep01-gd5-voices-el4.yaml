@@ -1,0 +1,12 @@
+license_id: lic-ep01-gd5-voices-el4
+asset_ref: ep-zombie-learning-01
+license_type: synthetic-voice-preset-dreamina-elevenlabs-v4
+scope:
+  channels:
+    - personal-learning
+  territory: global
+  until: 2027-12-31
+source_ref: https://dreamina.capcut.com/ai-tool/ai-canvas/bd40f03e-74af-4b35-865a-66013aae2cb2
+rights_branch: A
+model_snapshot_id: dreamina-elevenlabs-v4
+recorded_by: vai-local
