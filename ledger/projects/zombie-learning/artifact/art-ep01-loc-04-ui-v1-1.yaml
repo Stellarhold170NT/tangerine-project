@@ -1,0 +1,7 @@
+artifact_id: art-ep01-loc-04-ui-v1-1
+kind: location_plate
+episode_id: ep-zombie-learning-01
+phase: 3
+path: zombie-learning/assets/gd3a-dot2/loc-04-ui-v1.1.png
+sha256: 7e20026dc0ad76ca4470870ad8b0d60e199c9addcfab35424c4c5bdec8c83966
+status: approved
