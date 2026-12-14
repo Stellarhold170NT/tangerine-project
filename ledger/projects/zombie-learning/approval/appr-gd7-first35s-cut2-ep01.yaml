@@ -1,0 +1,9 @@
+approval_id: appr-gd7-first35s-cut2-ep01
+approver_role: owner (vai-local)
+approver_kind: human
+target:
+  table: artifact
+  id: art-ep01-gd7-first35s-cut2
+ts: 2026-12-14T19:27:00+07:00
+result: approved
+evidence_ref: knowledge/inbox/netshort/remake-kit/ep01-gd6-first33s-v2-multishot.md
